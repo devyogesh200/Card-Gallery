@@ -1,72 +1,72 @@
 const photos = [
 
 {
-img:"images/photo3.jpg",
+img:"photo3.jpg",
 text:"Her smile is my forever sunshine."
 },
 
 {
-img:"images/photo5.jpg",
+img:"photo5.jpg",
 text:"You makes every moment feel a little more special ✨"
 },
 
 {
-img:"images/photo6.jpg",
+img:"photo6.jpg",
 text:"You puts her heart into the little things that matter 💛"
 },
 
 {
-img:"images/photo8.jpg",
+img:"photo8.jpg",
 text:"A peaceful moment."
 },
 
 {
-img:"images/photo9.jpg",
+img:"photo9.jpg",
 text:"Enjoying the sunset and the peaceful view. 🌅."
 },
 
 {
-img:"images/photo10.jpg",
+img:"photo10.jpg",
 text:"Focused on code, thinking of her."
 },
 
 {
-img:"images/photo11.jpg",
+img:"photo11.jpg",
 text:"Self care break at parlour."
 },
 
 {
-img:"images/photo12.jpg",
+img:"photo12.jpg",
 text:"Shy smile."
 },
 
 {
-img:"images/photo1.jpg",
+img:"photo1.jpg",
 text:"My favorite first memory of her simple, sweet, and unforgettable 💛."
 },
 
 {
-img:"images/photo14.jpg",
+img:"photo14.jpg",
 text:"Your smile looks natural and makes the moment feel good 😊."
 },
 
 {
-img:"images/photo7.jpg",
+img:"photo7.jpg",
 text:"lovely vibe 🙂."
 },
 
 {
-img:"images/photo16.jpg",
+img:"photo16.jpg",
 text:"Pure Happy Vibes."
 },
 
 {
-img:"images/photo4.jpg",
+img:"photo4.jpg",
 text:"Have only one selfie with you, but it means a lot to me."
 },
 
 {
-img:"images/photo15.jpg",
+img:"photo15.jpg",
 text:"Every shot looks good."
 },
 
@@ -145,5 +145,6 @@ heart.remove();
 },6000);
 
 }
+
 
 setInterval(createHeart,600);
